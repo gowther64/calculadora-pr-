@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #121212;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.calculadora {
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 20px;
+    width: 280px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* DISPLAY */
+#display {
+  width: 100%;
+  background: #000;
+  color: #00ff88;
+  font-size: 2.5rem;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: right;
+  margin-bottom: 15px;
+  border: none;
+  outline: none;
+}
+
+/* GRID */
+.botoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* BOTÕES */
+button {
+    width: 100%;
+    height: 60px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #2c2c2c;
+    color: white;
+    transition: 0.2s;
+}
+
+/* HOVER */
+button:hover {
+    background: #3a3a3a;
+}
+
+/* CLICK */
+button:active {
+    transform: scale(0.95);
+}
+
+/* OPERADORES */
+button[data-value="+"],
+button[data-value="-"],
+button[data-value="*"],
+button[data-value="/"] {
+    background: #ff9500;
+}
+
+/* IGUAL */
+button[data-value="="] {
+    background: #00c853;
+    font-weight: bold;
+}
+
+/* LIMPAR */
+button[data-value="C"] {
+    background: #ff3b30;
+}
+
+/* ESPECIAIS */
+button[data-value="%"],
+button[data-value="()"] {
+    background: #505050;
+}
